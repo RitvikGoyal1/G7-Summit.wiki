@@ -35,7 +35,7 @@ flowchart LR
 | **Compatibility checker** | Checks parts against each other using fixed rules (CPU ↔ motherboard socket, RAM ↔ motherboard type, GPU length ↔ case, total wattage ↔ PSU) | Rule functions in the backend |
 | **Parts research job** | Uses AI to do the preliminary research and data scraping parts specs, then updates the items in the spec database. Runs a cron job every week to update for new releases | Scheduled cron job + LLM API |
 | **AI assistant logic** | Takes inputs from user: budget, use case and compatibility list, into plain-language recommendations and "why this part?" notes | LLM API, with prompts that only use our product and spec data |
-| **Spec database** | Stores component specs, compatibility rules and preset builds (see [[Data & Content|Data and Content]]) | Hosted database (e.g. PostgreSQL) |
+| **Spec database** | Stores component specs, compatibility rules and preset builds (see [Data & Content](Data-and-Content)) | Hosted database (e.g. PostgreSQL) |
 | **Comparison tool & preset builds** | In chat comparisons in plain language, and preset builds by budget | Theme pages that call the backend |
 | **Testing & QA** | Several compatibility tests, logic tests and security | Test cases tracked on GitHub Projects |
 
