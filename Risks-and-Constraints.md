@@ -70,3 +70,7 @@ Throughout our previous labs and research, we have identified a few risks and ch
 - [ ] Test the complete flow from asking the AI for a recommendation to adding a product to the cart.
 - [ ] Assign owners and deadlines to our tasks on GitHub Projects.
 - [ ] Revisit our risks and constraints as we make more progress.
+
+---
+
+[[← Back to Design|Design]] • [[Home]]

@@ -53,3 +53,8 @@ Our Shopify storefront helps shoppers find PC parts that fit their needs, budget
 - Create sample product and compatibility data for that category.
 - Turn the MVP stories into issues on our GitHub Project board.
 - Design the chat, comparison, and compatibility screens in Figma.
+
+
+---
+
+[[← Back to Design|Design]] • [[Home]]

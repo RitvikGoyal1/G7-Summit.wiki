@@ -39,3 +39,7 @@ This section covers the data our PC parts shop stores and uses, and the content 
 - [ ] List the spec fields needed for each part category (CPU, motherboard, RAM, GPU, PSU, case, storage, cooler) (Zachary Bennett, Dec 7, 2026)
 - [ ] Write the first compatibility rules: socket, RAM type, PSU wattage, GPU fits case (Zachary Bennett, Dec 14, 2026)
 - [ ] Draft 15–20 glossary entries
+
+---
+
+[[← Back to Design|Design]] • [[Home]]

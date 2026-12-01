@@ -73,3 +73,8 @@ flowchart LR
 - [ ] Prototype the chat widget on the storefront, ERDs
 - [ ] Build the first backend endpoint that runs the compatibility checker 
 - [ ] Update this diagram as components or decisions change 
+
+
+---
+
+[[← Back to Design|Design]] • [[Home]]
